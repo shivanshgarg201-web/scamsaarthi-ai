@@ -1,0 +1,76 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+  --font-display: "Plus Jakarta Sans", "Inter", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+  --color-canvas: #0c1017;
+  --color-surface: #131922;
+  --color-subtle: #1a2230;
+  --color-ink: #f1f5f9;
+  --color-muted: #94a3b8;
+  --color-line: #253041;
+  --color-brand: #3b82f6;
+  --color-brand-hover: #2563eb;
+  --color-accent: #60a5fa;
+  --color-danger: #f43f5e;
+  --color-warn: #f59e0b;
+  --color-ok: #10b981;
+}
+
+html {
+  color-scheme: dark;
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-canvas text-ink font-sans antialiased min-h-screen;
+  background-image:
+    radial-gradient(65rem 32rem at 20% -10%, rgb(59 130 246 / 0.11), transparent 60%),
+    radial-gradient(55rem 28rem at 85% -12%, rgb(14 165 233 / 0.08), transparent 60%);
+  background-attachment: fixed;
+}
+
+h1, h2, h3, .font-display {
+  font-family: var(--font-display);
+}
+
+::selection {
+  background: rgb(59 130 246 / 0.28);
+}
+
+@utility card {
+  @apply rounded-2xl border border-line bg-surface p-5 sm:p-6 shadow-[0_1px_0_rgb(255_255_255/0.03)_inset,0_12px_32px_-16px_rgb(0_0_0/0.6)];
+}
+
+@utility btn {
+  @apply inline-flex items-center justify-center gap-2 rounded-xl px-4 py-2.5 text-sm font-semibold transition cursor-pointer disabled:opacity-50 disabled:cursor-not-allowed focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent;
+}
+
+@utility btn-primary {
+  @apply btn bg-brand text-white hover:bg-brand-hover shadow-[0_1px_0_rgb(255_255_255/0.15)_inset,0_4px_12px_-2px_rgb(37_99_235/0.35)];
+}
+
+@utility btn-ghost {
+  @apply btn border border-line bg-subtle/75 text-ink hover:border-slate-500/60 hover:bg-subtle;
+}
+
+@utility btn-danger {
+  @apply btn border border-rose-500/30 bg-rose-500/12 text-rose-300 hover:bg-rose-500/20;
+}
+
+@utility input {
+  @apply w-full rounded-xl border border-line bg-canvas/85 px-3.5 py-2.5 text-sm text-ink placeholder:text-slate-500 focus:border-brand focus:outline-none focus:ring-3 focus:ring-blue-500/20;
+}
+
+@utility label {
+  @apply mb-1.5 block text-xs font-semibold uppercase tracking-wide text-slate-400;
+}
+
+@utility muted {
+  @apply text-muted;
+}
+
+@utility chip {
+  @apply inline-flex items-center gap-1.5 rounded-full border border-line bg-subtle px-3 py-1 text-xs font-medium text-slate-300 transition;
+}

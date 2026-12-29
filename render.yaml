@@ -1,0 +1,14 @@
+services:
+  - type: web
+    name: scamsaarthi-api
+    runtime: docker
+    rootDir: backend
+    healthCheckPath: /api/health
+    envVars:
+      - { key: GEMINI_API_KEY, sync: false }
+      - { key: GEMINI_MODEL, value: gemini-3.8-flash }
+      - { key: SUPABASE_URL, sync: false }
+      - { key: SUPABASE_ANON_KEY, sync: false }
+      - { key: SAFE_BROWSING_API_KEY, sync: false }
+      - { key: VIRUSTOTAL_API_KEY, sync: false }
+      - { key: ALLOWED_ORIGINS, sync: false }

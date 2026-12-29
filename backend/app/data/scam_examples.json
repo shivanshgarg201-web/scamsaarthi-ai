@@ -1,0 +1,130 @@
+[
+ {
+  "label": "Fake banking alert",
+  "text": "Dear customer your SBI account will be blocked today. Update your KYC now at the link below"
+ },
+ {
+  "label": "Fake banking alert",
+  "text": "Your HDFC netbanking is suspended. Verify PAN immediately to reactivate your account"
+ },
+ {
+  "label": "Fake banking alert",
+  "text": "Aapka bank khata band ho jayega, turant KYC update karein"
+ },
+ {
+  "label": "Fake banking alert",
+  "text": "आपका खाता आज बंद हो जाएगा, तुरंत केवाईसी अपडेट करें"
+ },
+ {
+  "label": "UPI payment scam",
+  "text": "I have sent you Rs 5000 by mistake please approve the collect request to return it"
+ },
+ {
+  "label": "UPI payment scam",
+  "text": "You received a cashback of 2999 enter your UPI PIN to claim"
+ },
+ {
+  "label": "UPI payment scam",
+  "text": "Refund pending scan this QR code and enter PIN to receive money"
+ },
+ {
+  "label": "UPI payment scam",
+  "text": "Cashback aaya hai, UPI PIN daalo aur paise receive karo"
+ },
+ {
+  "label": "Fake job or internship",
+  "text": "Work from home earn 3000 per day by liking videos join our Telegram"
+ },
+ {
+  "label": "Fake job or internship",
+  "text": "You are selected for internship without interview pay registration fee to confirm offer letter"
+ },
+ {
+  "label": "Fake job or internship",
+  "text": "Part time job rate hotels on Google and get paid daily"
+ },
+ {
+  "label": "Fake job or internship",
+  "text": "Ghar baithe kamao roz 2000 bas WhatsApp par message karo"
+ },
+ {
+  "label": "Investment fraud",
+  "text": "Guaranteed returns of 40% monthly join our VIP stock tips group"
+ },
+ {
+  "label": "Investment fraud",
+  "text": "Double your money in 15 days with our crypto trading bot risk free"
+ },
+ {
+  "label": "Investment fraud",
+  "text": "Institutional account IPO allotment guaranteed deposit today"
+ },
+ {
+  "label": "Investment fraud",
+  "text": "Paisa double scheme limited seats invest karo aaj hi"
+ },
+ {
+  "label": "Lottery and reward scam",
+  "text": "Congratulations you have won 25 lakh in KBC lucky draw contact manager on WhatsApp"
+ },
+ {
+  "label": "Lottery and reward scam",
+  "text": "Your reward points expire today claim your gift now"
+ },
+ {
+  "label": "Lottery and reward scam",
+  "text": "You are the lucky winner of an iPhone pay delivery charge to claim"
+ },
+ {
+  "label": "Lottery and reward scam",
+  "text": "आपने लॉटरी में इनाम जीता है, शुल्क भेजें"
+ },
+ {
+  "label": "Fake customer care",
+  "text": "For refund call our customer care helpline and install AnyDesk for support"
+ },
+ {
+  "label": "Fake customer care",
+  "text": "Your electricity will be disconnected tonight call the electricity officer immediately"
+ },
+ {
+  "label": "Fake customer care",
+  "text": "Courier delivery failed contact support number and download the app"
+ },
+ {
+  "label": "Fake customer care",
+  "text": "Bijli connection aaj raat kat jayega turant officer ko call karein"
+ },
+ {
+  "label": "Impersonation of authority",
+  "text": "This is CBI a parcel with illegal drugs is registered on your Aadhaar you are under digital arrest"
+ },
+ {
+  "label": "Impersonation of authority",
+  "text": "TRAI notice your mobile number will be disconnected due to illegal activity press 9"
+ },
+ {
+  "label": "Impersonation of authority",
+  "text": "Police case has been registered against you pay the settlement amount to avoid arrest"
+ },
+ {
+  "label": "Impersonation of authority",
+  "text": "Aap digital arrest mein hain, video call mat kaato, kisi ko mat batao"
+ },
+ {
+  "label": "Social engineering",
+  "text": "Hi mom I lost my phone this is my new number please send money urgently"
+ },
+ {
+  "label": "Social engineering",
+  "text": "This is your director I am in a meeting buy gift cards and send me the codes"
+ },
+ {
+  "label": "Social engineering",
+  "text": "Bhai emergency hai hospital mein hoon abhi 10000 bhej do kisi ko mat batana"
+ },
+ {
+  "label": "Social engineering",
+  "text": "I have your private photos pay within 24 hours or I will send them to your contacts"
+ }
+]
